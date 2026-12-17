@@ -1,0 +1,33 @@
+{
+  "name": "thirty-lives",
+  "version": "0.1.0",
+  "description": "The Konami code (↑ ↑ ↓ ↓ ← → ← → B A Start) as an easter egg on one text input: a Svelte 5 attachment over a pure, tested sequence and timing core.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "keywords": ["konami-code", "easter-egg", "svelte", "attachment", "keyboard"],
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*"
+  },
+  "files": ["src", "!src/**/*.test.ts"],
+  "scripts": {
+    "check": "tsc --noEmit && pnpm run test",
+    "test": "node --test 'src/**/*.test.ts'"
+  },
+  "peerDependencies": {
+    "svelte": "^5.29.0"
+  },
+  "peerDependenciesMeta": {
+    "svelte": { "optional": true }
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "svelte": "5.57.1",
+    "typescript": "6.0.3"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "packageManager": "pnpm@10.33.4"
+}
